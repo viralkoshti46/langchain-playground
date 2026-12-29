@@ -1,0 +1,24 @@
+[project]
+name = "langchain-playground"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "viral koshti", email = "viralkoshti46@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.1",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.11",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+langchain-playground = "langchain_playground:main"
+
+[build-system]
+requires = ["uv_build>=0.12.20,<0.13.0"]
+build-backend = "uv_build"
